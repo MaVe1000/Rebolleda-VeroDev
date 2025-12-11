@@ -1,66 +1,67 @@
 /* eslint-disable no-unused-vars */
-import React from 'react';
-import { motion } from 'framer-motion';
-import { Briefcase, GraduationCap, Award } from 'lucide-react';
+import React from "react";
+import { motion } from "framer-motion";
+import { Briefcase, GraduationCap, Award } from "lucide-react";
 
 export default function ExperienceSection() {
   const experiences = [
     {
-      type: 'work',
-      title: 'Frontend Developer Trainee',
-      company: 'MindDev Perú',
-      period: 'Julio 2025 - Diciembre 2025',
+      type: "work",
+      title: "Frontend Developer Trainee",
+      company: "MindDev Perú",
+      period: "Julio 2025 - Diciembre 2025",
       description: [
-        'Desarrollo de interfaces responsivas e interactivas',
-        'Colaboración con equipos de diseño y backend',
-        'Versionado de código con Git/GitHub',
-        'Testing y debugging con Selenium',
-        'Seguimiento de tareas con metodologías ágiles (Jira/Trello)'
-      ]
+        "Desarrollo de interfaces responsivas e interactivas",
+        "Colaboración con equipos de diseño y backend",
+        "Versionado de código con Git/GitHub",
+        "Testing y debugging con Selenium",
+        "Seguimiento de tareas con metodologías ágiles (Jira/Trello)",
+      ],
     },
     {
-      type: 'work',
-      title: 'Administradora Contable',
-      company: 'VITEX',
-      period: '2011 - Presente',
+      type: "work",
+      title: "Administradora Contable",
+      company: "VITEX",
+      period: "2011 - Presente",
       description: [
-        'Coordinación de flujos de trabajo y documentación',
-        'Atención al cliente y gestión de registros digitales',
-        'Optimización de procesos administrativos'
-      ]
-    }
+        "Coordinación de flujos de trabajo y documentación",
+        "Atención al cliente y gestión de registros digitales",
+        "Optimización de procesos administrativos",
+      ],
+    },
   ];
 
   const education = [
     {
-      title: 'Frontend Development',
-      institution: 'Ingenias | Fundación YPF',
-      period: '2024 - 2025'
+      title: "Frontend Development",
+      institution: "Ingenias | Fundación YPF",
+      period: "2024 - 2025",
     },
     {
-      title: 'Backend con Java y Spring Boot',
-      institution: 'Alura Latam + Oracle',
-      period: '2025 - 2026'
+      title: "Backend con Java y Spring Boot",
+      institution: "Alura Latam + Oracle",
+      period: "2025 - 2026",
     },
     {
-      title: 'Software Testing',
-      institution: 'GlobalLogic & Edutin',
-      period: '2024 - 2025'
+      title: "Software Testing",
+      institution: "GlobalLogic & Edutin",
+      period: "2024 - 2025",
     },
     {
-      title: 'Técnico en Administración de Empresas',
-      institution: 'Chubut',
-      period: '2009'
-    }
+      title: "Técnico en Administración de Empresas",
+      institution: "Chubut",
+      period: "2009",
+    },
   ];
 
   const certifications = [
-    'HTML & CSS (Flexbox / Responsive) - Alura Latam',
-    'Git & GitHub - Alura Latam',
-    'Java OOP & Basics - Alura Latam',
-    'JavaScript Programming Logic - Alura Latam',
-    'QA Fundamentals - Edutin / GlobalLogic',
-    'SQL Basics - Desafío Latam'
+    "REACT JS - Talento Tech. Buenos Aires",
+    "HTML & CSS (Flexbox / Responsive) - Alura Latam",
+    "Git & GitHub - Alura Latam",
+    "Java OOP & Basics - Alura Latam",
+    "JavaScript Programming Logic - Alura Latam",
+    "QA Fundamentals - Edutin / GlobalLogic",
+    "SQL Basics - Desafío Latam",
   ];
 
   return (
@@ -79,7 +80,10 @@ export default function ExperienceSection() {
               <Briefcase className="w-6 h-6 text-white" />
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-white">
-              Experiencia <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Profesional</span>
+              Experiencia{" "}
+              <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+                Profesional
+              </span>
             </h2>
           </div>
 
@@ -97,10 +101,14 @@ export default function ExperienceSection() {
                 <div className="relative bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-2xl p-8 hover:border-slate-600 transition-all duration-300">
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
                     <div>
-                      <h3 className="text-2xl font-bold text-white mb-2">{exp.title}</h3>
+                      <h3 className="text-2xl font-bold text-white mb-2">
+                        {exp.title}
+                      </h3>
                       <p className="text-blue-400 font-medium">{exp.company}</p>
                     </div>
-                    <span className="text-slate-400 text-sm mt-2 md:mt-0">{exp.period}</span>
+                    <span className="text-slate-400 text-sm mt-2 md:mt-0">
+                      {exp.period}
+                    </span>
                   </div>
                   <ul className="space-y-2 text-slate-400">
                     {exp.description.map((item, i) => (
@@ -143,8 +151,12 @@ export default function ExperienceSection() {
                   viewport={{ once: true }}
                   className="bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-xl p-6 hover:border-purple-500/50 transition-all duration-300"
                 >
-                  <h3 className="text-lg font-bold text-white mb-2">{edu.title}</h3>
-                  <p className="text-purple-400 text-sm font-medium mb-1">{edu.institution}</p>
+                  <h3 className="text-lg font-bold text-white mb-2">
+                    {edu.title}
+                  </h3>
+                  <p className="text-purple-400 text-sm font-medium mb-1">
+                    {edu.institution}
+                  </p>
                   <p className="text-slate-500 text-sm">{edu.period}</p>
                 </motion.div>
               ))}

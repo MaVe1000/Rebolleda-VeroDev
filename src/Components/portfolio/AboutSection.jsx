@@ -48,14 +48,15 @@ export default function AboutSection() {
             </span>
           </h2>
           <p className="text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed">
-            Desarrolladora Frontend Junior con experiencia práctica en la
-            construcción de interfaces web responsivas, integración de APIs
-            RESTful y aplicación de prácticas modernas de desarrollo.
-            Recientemente completé un rol como Frontend Developer Trainee en
-            MindDev Perú, donde contribuí a flujos de trabajo reales, implementé
-            mejoras de UI y colaboré con equipos multifuncionales. Apasionada
-            por la tecnología que mejora los viajes, la experiencia de usuario y
-            la conectividad global.
+            ¡Hola! Soy una Desarrolladora Frontend con experiencia práctica en
+            la construcción de interfaces web responsivas, integración de APIs
+            RESTful y aplicación de prácticas modernas de desarrollo. Trabajé en
+            proyectos donde contribuí a flujos de trabajo reales, implementé
+            mejoras de UI y colaboré con equipos multifuncionales. Actualmente
+            continuo ampliando mis conocimientos, incorporando Rust para contratos
+            inteligentes en Web 3 y desarrollos con React y Next.Js. Soy una
+            persona Apasionada por la tecnología, la experiencia de usuario y la
+            conectividad global.
           </p>
         </motion.div>
 
