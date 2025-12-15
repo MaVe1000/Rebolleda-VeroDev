@@ -18,6 +18,11 @@ export default function SkillsSection() {
         "Tailwind CSS",
       ],
     },
+    backend: {
+      label: "Backend & Database",
+      color: "from-purple-400 to-pink-400",
+      skills: ["Java", "Rust", "Spring Boot", "PostgreSQL", "MySQL", "MongoDB"],
+    },
     tools: {
       label: "Herramientas & Testing",
       color: "from-orange-400 to-red-400",
@@ -34,11 +39,7 @@ export default function SkillsSection() {
         "Selenium IDE",
       ],
     },
-    backend: {
-      label: "Backend & Database",
-      color: "from-purple-400 to-pink-400",
-      skills: ["Java", "Rust", "Spring Boot", "PostgreSQL"],
-    },
+
     analytics: {
       label: "Analytics & Other",
       color: "from-green-400 to-emerald-400",

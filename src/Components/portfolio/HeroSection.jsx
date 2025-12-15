@@ -86,8 +86,7 @@ export default function HeroSection() {
               transition={{ delay: 0.5, duration: 0.8 }}
               className="text-xl md:text-2xl text-slate-400 max-w-3xl mx-auto leading-relaxed"
             >
-              Junior Frontend Developer | Apasionada por Travel Tech & User
-              Experience
+              Desarrolladora web | Construyendo soluciones escalables y orientadas al usuario
             </motion.p>
           </div>
 

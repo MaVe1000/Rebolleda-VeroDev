@@ -1,33 +1,33 @@
 /* eslint-disable no-unused-vars */
 import React from "react";
 import { motion } from "framer-motion";
-import { Code2, Sparkles, Rocket, Heart } from "lucide-react";
+import { Code2, Sparkles, Rocket, Database } from "lucide-react";
 
 export default function AboutSection() {
   const features = [
     {
       icon: Code2,
-      title: "Desarrollo Frontend",
+      title: "Desarrollo Web",
       description:
-        "HTML5, CSS3, JavaScript/TypeScript, Angular, React y Vue.js para interfaces modernas",
+        "HTML5, CSS3, JavaScript/TypeScript, Angular, React y Vue.js para interfaces modernas.",
+    },
+    {
+      icon: Database,
+      title: "Backend & Datos",
+      description:
+        "Base en Java, APIs REST, lógica de negocio y bases de datos SQL.",
     },
     {
       icon: Sparkles,
-      title: "Diseño Responsivo",
+      title: "Diseño UX Responsivo",
       description:
-        "Interfaces adaptables que funcionan perfectamente en cualquier dispositivo",
+        "Interfaces adaptables que funcionan perfectamente en cualquier dispositivo, centradas en el usuario.",
     },
     {
       icon: Rocket,
       title: "Metodologías Ágiles",
       description:
-        "Experiencia trabajando en equipos con Git, Jira y prácticas colaborativas",
-    },
-    {
-      icon: Heart,
-      title: "Pasión por UX",
-      description:
-        "Enfocada en crear experiencias digitales centradas en el usuario",
+        "Experiencia trabajando en equipos con Git, Jira y prácticas colaborativas.",
     },
   ];
 
@@ -48,15 +48,16 @@ export default function AboutSection() {
             </span>
           </h2>
           <p className="text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed">
-            ¡Hola! Soy una Desarrolladora Frontend con experiencia práctica en
-            la construcción de interfaces web responsivas, integración de APIs
-            RESTful y aplicación de prácticas modernas de desarrollo. Trabajé en
-            proyectos donde contribuí a flujos de trabajo reales, implementé
-            mejoras de UI y colaboré con equipos multifuncionales. Actualmente
-            continuo ampliando mis conocimientos, incorporando Rust para contratos
-            inteligentes en Web 3 y desarrollos con React y Next.Js. Soy una
-            persona Apasionada por la tecnología, la experiencia de usuario y la
-            conectividad global.
+            ¡Hola! Soy Desarrolladora Web en formación continua, con experiencia
+            práctica en el desarrollo de aplicaciones web, integración de APIs
+            REST y participación en proyectos con flujos de trabajo reales. He
+            trabajado en la implementación de mejoras funcionales, corrección de
+            incidencias y colaboración con equipos multidisciplinarios.
+            Actualmente continúo ampliando mis conocimientos en desarrollo de
+            software, incorporando tecnologías backend, bases de datos y nuevas
+            herramientas orientadas a la construcción de soluciones escalables.
+            Me motiva la tecnología, la resolución de problemas y la creación de
+            productos funcionales orientados al usuario.
           </p>
         </motion.div>
 
